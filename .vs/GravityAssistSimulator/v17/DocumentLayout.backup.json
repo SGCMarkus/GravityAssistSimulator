@@ -1,0 +1,245 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "Z:\\Uni\\Master\\2. Semester\\Selected Topics\\GravityAssistSimulator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0599F5-38E2-4EE5-A347-DC7BA757DEF2}|GravityAssistSimulator.csproj|z:\\uni\\master\\2. semester\\selected topics\\gravityassistsimulator\\gravityassistsimulator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D0599F5-38E2-4EE5-A347-DC7BA757DEF2}|GravityAssistSimulator.csproj|solutionrelative:gravityassistsimulator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0599F5-38E2-4EE5-A347-DC7BA757DEF2}|GravityAssistSimulator.csproj|z:\\uni\\master\\2. semester\\selected topics\\gravityassistsimulator\\objects\\global\\camera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D0599F5-38E2-4EE5-A347-DC7BA757DEF2}|GravityAssistSimulator.csproj|solutionrelative:objects\\global\\camera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0599F5-38E2-4EE5-A347-DC7BA757DEF2}|GravityAssistSimulator.csproj|z:\\uni\\master\\2. semester\\selected topics\\gravityassistsimulator\\objects\\storage\\texturestorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D0599F5-38E2-4EE5-A347-DC7BA757DEF2}|GravityAssistSimulator.csproj|solutionrelative:objects\\storage\\texturestorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0599F5-38E2-4EE5-A347-DC7BA757DEF2}|GravityAssistSimulator.csproj|z:\\uni\\master\\2. semester\\selected topics\\gravityassistsimulator\\utils\\dbwrapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D0599F5-38E2-4EE5-A347-DC7BA757DEF2}|GravityAssistSimulator.csproj|solutionrelative:utils\\dbwrapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0599F5-38E2-4EE5-A347-DC7BA757DEF2}|GravityAssistSimulator.csproj|z:\\uni\\master\\2. semester\\selected topics\\gravityassistsimulator\\gravityassistsimulatorcommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D0599F5-38E2-4EE5-A347-DC7BA757DEF2}|GravityAssistSimulator.csproj|solutionrelative:gravityassistsimulatorcommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0599F5-38E2-4EE5-A347-DC7BA757DEF2}|GravityAssistSimulator.csproj|z:\\uni\\master\\2. semester\\selected topics\\gravityassistsimulator\\objects\\storage\\textstorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D0599F5-38E2-4EE5-A347-DC7BA757DEF2}|GravityAssistSimulator.csproj|solutionrelative:objects\\storage\\textstorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0599F5-38E2-4EE5-A347-DC7BA757DEF2}|GravityAssistSimulator.csproj|z:\\uni\\master\\2. semester\\selected topics\\gravityassistsimulator\\objects\\shapes\\primitive\\shapes3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D0599F5-38E2-4EE5-A347-DC7BA757DEF2}|GravityAssistSimulator.csproj|solutionrelative:objects\\shapes\\primitive\\shapes3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0599F5-38E2-4EE5-A347-DC7BA757DEF2}|GravityAssistSimulator.csproj|z:\\uni\\master\\2. semester\\selected topics\\gravityassistsimulator\\objects\\shapes\\complex\\sphere.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D0599F5-38E2-4EE5-A347-DC7BA757DEF2}|GravityAssistSimulator.csproj|solutionrelative:objects\\shapes\\complex\\sphere.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0599F5-38E2-4EE5-A347-DC7BA757DEF2}|GravityAssistSimulator.csproj|z:\\uni\\master\\2. semester\\selected topics\\gravityassistsimulator\\objects\\shapes\\complex\\square.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D0599F5-38E2-4EE5-A347-DC7BA757DEF2}|GravityAssistSimulator.csproj|solutionrelative:objects\\shapes\\complex\\square.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0599F5-38E2-4EE5-A347-DC7BA757DEF2}|GravityAssistSimulator.csproj|z:\\uni\\master\\2. semester\\selected topics\\gravityassistsimulator\\objects\\shapes\\primitive\\shapes2d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D0599F5-38E2-4EE5-A347-DC7BA757DEF2}|GravityAssistSimulator.csproj|solutionrelative:objects\\shapes\\primitive\\shapes2d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0599F5-38E2-4EE5-A347-DC7BA757DEF2}|GravityAssistSimulator.csproj|z:\\uni\\master\\2. semester\\selected topics\\gravityassistsimulator\\objects\\entities\\planet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D0599F5-38E2-4EE5-A347-DC7BA757DEF2}|GravityAssistSimulator.csproj|solutionrelative:objects\\entities\\planet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0599F5-38E2-4EE5-A347-DC7BA757DEF2}|GravityAssistSimulator.csproj|z:\\uni\\master\\2. semester\\selected topics\\gravityassistsimulator\\objects\\entities\\orbit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D0599F5-38E2-4EE5-A347-DC7BA757DEF2}|GravityAssistSimulator.csproj|solutionrelative:objects\\entities\\orbit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D0599F5-38E2-4EE5-A347-DC7BA757DEF2}|GravityAssistSimulator.csproj|z:\\uni\\master\\2. semester\\selected topics\\gravityassistsimulator\\objects\\entities\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D0599F5-38E2-4EE5-A347-DC7BA757DEF2}|GravityAssistSimulator.csproj|solutionrelative:objects\\entities\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Camera.cs",
+              "DocumentMoniker": "Z:\\Uni\\Master\\2. Semester\\Selected Topics\\GravityAssistSimulator\\Objects\\Global\\Camera.cs",
+              "RelativeDocumentMoniker": "Objects\\Global\\Camera.cs",
+              "ToolTip": "Z:\\Uni\\Master\\2. Semester\\Selected Topics\\GravityAssistSimulator\\Objects\\Global\\Camera.cs",
+              "RelativeToolTip": "Objects\\Global\\Camera.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAADwv4QAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-22T22:54:02.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Square.cs",
+              "DocumentMoniker": "Z:\\Uni\\Master\\2. Semester\\Selected Topics\\GravityAssistSimulator\\Objects\\Shapes\\Complex\\Square.cs",
+              "RelativeDocumentMoniker": "Objects\\Shapes\\Complex\\Square.cs",
+              "ToolTip": "Z:\\Uni\\Master\\2. Semester\\Selected Topics\\GravityAssistSimulator\\Objects\\Shapes\\Complex\\Square.cs",
+              "RelativeToolTip": "Objects\\Shapes\\Complex\\Square.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAwwD8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T22:09:10.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Sphere.cs",
+              "DocumentMoniker": "Z:\\Uni\\Master\\2. Semester\\Selected Topics\\GravityAssistSimulator\\Objects\\Shapes\\Complex\\Sphere.cs",
+              "RelativeDocumentMoniker": "Objects\\Shapes\\Complex\\Sphere.cs",
+              "ToolTip": "Z:\\Uni\\Master\\2. Semester\\Selected Topics\\GravityAssistSimulator\\Objects\\Shapes\\Complex\\Sphere.cs",
+              "RelativeToolTip": "Objects\\Shapes\\Complex\\Sphere.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T22:09:01.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Shapes3D.cs",
+              "DocumentMoniker": "Z:\\Uni\\Master\\2. Semester\\Selected Topics\\GravityAssistSimulator\\Objects\\Shapes\\Primitive\\Shapes3D.cs",
+              "RelativeDocumentMoniker": "Objects\\Shapes\\Primitive\\Shapes3D.cs",
+              "ToolTip": "Z:\\Uni\\Master\\2. Semester\\Selected Topics\\GravityAssistSimulator\\Objects\\Shapes\\Primitive\\Shapes3D.cs",
+              "RelativeToolTip": "Objects\\Shapes\\Primitive\\Shapes3D.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAmwGYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T22:07:19.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Shapes2D.cs",
+              "DocumentMoniker": "Z:\\Uni\\Master\\2. Semester\\Selected Topics\\GravityAssistSimulator\\Objects\\Shapes\\Primitive\\Shapes2D.cs",
+              "RelativeDocumentMoniker": "Objects\\Shapes\\Primitive\\Shapes2D.cs",
+              "ToolTip": "Z:\\Uni\\Master\\2. Semester\\Selected Topics\\GravityAssistSimulator\\Objects\\Shapes\\Primitive\\Shapes2D.cs",
+              "RelativeToolTip": "Objects\\Shapes\\Primitive\\Shapes2D.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAcwBoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T22:04:29.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Planet.cs",
+              "DocumentMoniker": "Z:\\Uni\\Master\\2. Semester\\Selected Topics\\GravityAssistSimulator\\Objects\\Entities\\Planet.cs",
+              "RelativeDocumentMoniker": "Objects\\Entities\\Planet.cs",
+              "ToolTip": "Z:\\Uni\\Master\\2. Semester\\Selected Topics\\GravityAssistSimulator\\Objects\\Entities\\Planet.cs",
+              "RelativeToolTip": "Objects\\Entities\\Planet.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAmwE8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T22:02:36.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TextureStorage.cs",
+              "DocumentMoniker": "Z:\\Uni\\Master\\2. Semester\\Selected Topics\\GravityAssistSimulator\\Objects\\Storage\\TextureStorage.cs",
+              "RelativeDocumentMoniker": "Objects\\Storage\\TextureStorage.cs",
+              "ToolTip": "Z:\\Uni\\Master\\2. Semester\\Selected Topics\\GravityAssistSimulator\\Objects\\Storage\\TextureStorage.cs",
+              "RelativeToolTip": "Objects\\Storage\\TextureStorage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T21:25:29.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Orbit.cs",
+              "DocumentMoniker": "Z:\\Uni\\Master\\2. Semester\\Selected Topics\\GravityAssistSimulator\\Objects\\Entities\\Orbit.cs",
+              "RelativeDocumentMoniker": "Objects\\Entities\\Orbit.cs",
+              "ToolTip": "Z:\\Uni\\Master\\2. Semester\\Selected Topics\\GravityAssistSimulator\\Objects\\Entities\\Orbit.cs",
+              "RelativeToolTip": "Objects\\Entities\\Orbit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T21:21:58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Entity.cs",
+              "DocumentMoniker": "Z:\\Uni\\Master\\2. Semester\\Selected Topics\\GravityAssistSimulator\\Objects\\Entities\\Entity.cs",
+              "RelativeDocumentMoniker": "Objects\\Entities\\Entity.cs",
+              "ToolTip": "Z:\\Uni\\Master\\2. Semester\\Selected Topics\\GravityAssistSimulator\\Objects\\Entities\\Entity.cs",
+              "RelativeToolTip": "Objects\\Entities\\Entity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T21:21:51.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DBWrapper.cs",
+              "DocumentMoniker": "Z:\\Uni\\Master\\2. Semester\\Selected Topics\\GravityAssistSimulator\\Utils\\DBWrapper.cs",
+              "RelativeDocumentMoniker": "Utils\\DBWrapper.cs",
+              "ToolTip": "Z:\\Uni\\Master\\2. Semester\\Selected Topics\\GravityAssistSimulator\\Utils\\DBWrapper.cs",
+              "RelativeToolTip": "Utils\\DBWrapper.cs",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAUwLcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T21:13:01.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GravityAssistSimulatorCommands.cs",
+              "DocumentMoniker": "Z:\\Uni\\Master\\2. Semester\\Selected Topics\\GravityAssistSimulator\\GravityAssistSimulatorCommands.cs",
+              "RelativeDocumentMoniker": "GravityAssistSimulatorCommands.cs",
+              "ToolTip": "Z:\\Uni\\Master\\2. Semester\\Selected Topics\\GravityAssistSimulator\\GravityAssistSimulatorCommands.cs",
+              "RelativeToolTip": "GravityAssistSimulatorCommands.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAgwDYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T20:49:42.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TextStorage.cs",
+              "DocumentMoniker": "Z:\\Uni\\Master\\2. Semester\\Selected Topics\\GravityAssistSimulator\\Objects\\Storage\\TextStorage.cs",
+              "RelativeDocumentMoniker": "Objects\\Storage\\TextStorage.cs",
+              "ToolTip": "Z:\\Uni\\Master\\2. Semester\\Selected Topics\\GravityAssistSimulator\\Objects\\Storage\\TextStorage.cs",
+              "RelativeToolTip": "Objects\\Storage\\TextStorage.cs",
+              "ViewState": "AgIAAJQAAAAAAAAAAAArwLAAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T20:47:39.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GravityAssistSimulator.cs",
+              "DocumentMoniker": "Z:\\Uni\\Master\\2. Semester\\Selected Topics\\GravityAssistSimulator\\GravityAssistSimulator.cs",
+              "RelativeDocumentMoniker": "GravityAssistSimulator.cs",
+              "ToolTip": "Z:\\Uni\\Master\\2. Semester\\Selected Topics\\GravityAssistSimulator\\GravityAssistSimulator.cs",
+              "RelativeToolTip": "GravityAssistSimulator.cs",
+              "ViewState": "AgIAAPEAAAAAAAAAAAAYwPgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T20:46:57.292Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 290,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

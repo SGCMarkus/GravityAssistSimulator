@@ -1,0 +1,572 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v5.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v5.0": {
+      "GravityAssistSimulator/1.0.0": {
+        "dependencies": {
+          "MathNet.Numerics": "5.0.0",
+          "MathNet.Numerics.MKL.Linux-x64": "2.0.0",
+          "MathNet.Numerics.MKL.Win-x64": "3.0.0",
+          "Microsoft.Data.Sqlite": "6.0.5",
+          "Microsoft.Data.Sqlite.Core": "6.0.5",
+          "OpenTK": "4.7.2",
+          "SixLabors.Fonts": "1.0.0-beta16",
+          "SixLabors.ImageSharp": "2.1.1",
+          "SixLabors.ImageSharp.Drawing": "1.0.0-beta14"
+        },
+        "runtime": {
+          "GravityAssistSimulator.dll": {}
+        }
+      },
+      "MathNet.Numerics/5.0.0": {
+        "runtime": {
+          "lib/net5.0/MathNet.Numerics.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.0.0"
+          }
+        }
+      },
+      "MathNet.Numerics.MKL.Linux-x64/2.0.0": {},
+      "MathNet.Numerics.MKL.Win-x64/3.0.0": {
+        "dependencies": {
+          "MathNet.Numerics.Providers.MKL": "5.0.0"
+        },
+        "runtimeTargets": {
+          "runtimes/win-x64/native/libMathNetNumericsMKL.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "3.0.0.0"
+          },
+          "runtimes/win-x64/native/libiomp5md.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "5.0.2021.1013"
+          }
+        }
+      },
+      "MathNet.Numerics.Providers.MKL/5.0.0": {
+        "dependencies": {
+          "MathNet.Numerics": "5.0.0"
+        },
+        "runtime": {
+          "lib/net5.0/MathNet.Numerics.Providers.MKL.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.0.0"
+          }
+        }
+      },
+      "Microsoft.Data.Sqlite/6.0.5": {
+        "dependencies": {
+          "Microsoft.Data.Sqlite.Core": "6.0.5",
+          "SQLitePCLRaw.bundle_e_sqlite3": "2.0.6"
+        }
+      },
+      "Microsoft.Data.Sqlite.Core/6.0.5": {
+        "dependencies": {
+          "SQLitePCLRaw.core": "2.0.6"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.Data.Sqlite.dll": {
+            "assemblyVersion": "6.0.5.0",
+            "fileVersion": "6.0.522.21804"
+          }
+        }
+      },
+      "Microsoft.NETCore.Platforms/5.0.0": {},
+      "OpenTK/4.7.2": {
+        "dependencies": {
+          "OpenTK.Compute": "4.7.2",
+          "OpenTK.Core": "4.7.2",
+          "OpenTK.Graphics": "4.7.2",
+          "OpenTK.Input": "4.7.2",
+          "OpenTK.Mathematics": "4.7.2",
+          "OpenTK.OpenAL": "4.7.2",
+          "OpenTK.Windowing.Common": "4.7.2",
+          "OpenTK.Windowing.Desktop": "4.7.2",
+          "OpenTK.Windowing.GraphicsLibraryFramework": "4.7.2"
+        }
+      },
+      "OpenTK.Compute/4.7.2": {
+        "runtime": {
+          "lib/netcoreapp3.1/OpenTK.Compute.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "OpenTK.Core/4.7.2": {
+        "runtime": {
+          "lib/netstandard2.1/OpenTK.Core.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "4.0.0.0"
+          }
+        }
+      },
+      "OpenTK.Graphics/4.7.2": {
+        "dependencies": {
+          "OpenTK.Core": "4.7.2",
+          "OpenTK.Mathematics": "4.7.2"
+        },
+        "runtime": {
+          "lib/netcoreapp3.1/OpenTK.Graphics.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "4.0.0.0"
+          }
+        }
+      },
+      "OpenTK.Input/4.7.2": {
+        "runtime": {
+          "lib/netstandard2.0/OpenTK.Input.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "4.0.0.0"
+          }
+        }
+      },
+      "OpenTK.Mathematics/4.7.2": {
+        "dependencies": {
+          "System.Runtime.CompilerServices.Unsafe": "5.0.0"
+        },
+        "runtime": {
+          "lib/netcoreapp3.1/OpenTK.Mathematics.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "4.0.0.0"
+          }
+        }
+      },
+      "OpenTK.OpenAL/4.7.2": {
+        "dependencies": {
+          "OpenTK.Core": "4.7.2",
+          "OpenTK.Mathematics": "4.7.2"
+        },
+        "runtime": {
+          "lib/netcoreapp3.1/OpenTK.OpenAL.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "4.0.0.0"
+          }
+        }
+      },
+      "OpenTK.redist.glfw/3.3.7.25": {
+        "runtimeTargets": {
+          "runtimes/osx-arm64/native/libglfw.3.dylib": {
+            "rid": "osx-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/osx-x64/native/libglfw.3.dylib": {
+            "rid": "osx-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/glfw3.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x86/native/glfw3.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "OpenTK.Windowing.Common/4.7.2": {
+        "dependencies": {
+          "OpenTK.Core": "4.7.2",
+          "OpenTK.Mathematics": "4.7.2"
+        },
+        "runtime": {
+          "lib/netcoreapp3.1/OpenTK.Windowing.Common.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "4.0.0.0"
+          }
+        }
+      },
+      "OpenTK.Windowing.Desktop/4.7.2": {
+        "dependencies": {
+          "OpenTK.Core": "4.7.2",
+          "OpenTK.Mathematics": "4.7.2",
+          "OpenTK.Windowing.Common": "4.7.2",
+          "OpenTK.Windowing.GraphicsLibraryFramework": "4.7.2"
+        },
+        "runtime": {
+          "lib/netcoreapp3.1/OpenTK.Windowing.Desktop.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "4.0.0.0"
+          }
+        }
+      },
+      "OpenTK.Windowing.GraphicsLibraryFramework/4.7.2": {
+        "dependencies": {
+          "OpenTK.Core": "4.7.2",
+          "OpenTK.redist.glfw": "3.3.7.25"
+        },
+        "runtime": {
+          "lib/netcoreapp3.1/OpenTK.Windowing.GraphicsLibraryFramework.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "4.0.0.0"
+          }
+        }
+      },
+      "SixLabors.Fonts/1.0.0-beta16": {
+        "runtime": {
+          "lib/netcoreapp3.1/SixLabors.Fonts.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "SixLabors.ImageSharp/2.1.1": {
+        "dependencies": {
+          "System.Runtime.CompilerServices.Unsafe": "5.0.0",
+          "System.Text.Encoding.CodePages": "5.0.0"
+        },
+        "runtime": {
+          "lib/netcoreapp3.1/SixLabors.ImageSharp.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.1.1.0"
+          }
+        }
+      },
+      "SixLabors.ImageSharp.Drawing/1.0.0-beta14": {
+        "dependencies": {
+          "SixLabors.Fonts": "1.0.0-beta16",
+          "SixLabors.ImageSharp": "2.1.1"
+        },
+        "runtime": {
+          "lib/netcoreapp3.1/SixLabors.ImageSharp.Drawing.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "SQLitePCLRaw.bundle_e_sqlite3/2.0.6": {
+        "dependencies": {
+          "SQLitePCLRaw.core": "2.0.6",
+          "SQLitePCLRaw.lib.e_sqlite3": "2.0.6",
+          "SQLitePCLRaw.provider.e_sqlite3": "2.0.6"
+        },
+        "runtime": {
+          "lib/netstandard2.0/SQLitePCLRaw.batteries_v2.dll": {
+            "assemblyVersion": "2.0.6.1341",
+            "fileVersion": "2.0.6.1341"
+          }
+        }
+      },
+      "SQLitePCLRaw.core/2.0.6": {
+        "dependencies": {
+          "System.Memory": "4.5.3"
+        },
+        "runtime": {
+          "lib/netstandard2.0/SQLitePCLRaw.core.dll": {
+            "assemblyVersion": "2.0.6.1341",
+            "fileVersion": "2.0.6.1341"
+          }
+        }
+      },
+      "SQLitePCLRaw.lib.e_sqlite3/2.0.6": {
+        "runtimeTargets": {
+          "runtimes/alpine-x64/native/libe_sqlite3.so": {
+            "rid": "alpine-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-arm/native/libe_sqlite3.so": {
+            "rid": "linux-arm",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-arm64/native/libe_sqlite3.so": {
+            "rid": "linux-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-armel/native/libe_sqlite3.so": {
+            "rid": "linux-armel",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-mips64/native/libe_sqlite3.so": {
+            "rid": "linux-mips64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-musl-x64/native/libe_sqlite3.so": {
+            "rid": "linux-musl-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-s390x/native/libe_sqlite3.so": {
+            "rid": "linux-s390x",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-x64/native/libe_sqlite3.so": {
+            "rid": "linux-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-x86/native/libe_sqlite3.so": {
+            "rid": "linux-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/osx-arm64/native/libe_sqlite3.dylib": {
+            "rid": "osx-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/osx-x64/native/libe_sqlite3.dylib": {
+            "rid": "osx-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-arm/native/e_sqlite3.dll": {
+            "rid": "win-arm",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-arm64/native/e_sqlite3.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/e_sqlite3.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x86/native/e_sqlite3.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "SQLitePCLRaw.provider.e_sqlite3/2.0.6": {
+        "dependencies": {
+          "SQLitePCLRaw.core": "2.0.6"
+        },
+        "runtime": {
+          "lib/net5.0/SQLitePCLRaw.provider.e_sqlite3.dll": {
+            "assemblyVersion": "2.0.6.1341",
+            "fileVersion": "2.0.6.1341"
+          }
+        }
+      },
+      "System.Memory/4.5.3": {},
+      "System.Runtime.CompilerServices.Unsafe/5.0.0": {},
+      "System.Text.Encoding.CodePages/5.0.0": {
+        "dependencies": {
+          "Microsoft.NETCore.Platforms": "5.0.0"
+        }
+      }
+    }
+  },
+  "libraries": {
+    "GravityAssistSimulator/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "MathNet.Numerics/5.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-pg1W2VwaEQMAiTpGK840hZgzavnqjlCMTVSbtVCXVyT+7AX4mc1o89SPv4TBlAjhgCOo9c1Y+jZ5m3ti2YgGgA==",
+      "path": "mathnet.numerics/5.0.0",
+      "hashPath": "mathnet.numerics.5.0.0.nupkg.sha512"
+    },
+    "MathNet.Numerics.MKL.Linux-x64/2.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-B7jGm1LISJYTvubY+HkV6cSINWvX/0CQ79Fw1NBYVPWGUpoMlC0G//0C6nv3msnMk+thlGLgIrxv2C3y3XBpbw==",
+      "path": "mathnet.numerics.mkl.linux-x64/2.0.0",
+      "hashPath": "mathnet.numerics.mkl.linux-x64.2.0.0.nupkg.sha512"
+    },
+    "MathNet.Numerics.MKL.Win-x64/3.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-tgp9xQlPCiIqZ+VWJo2/c7GalV+1ucJkiaV7XEh9uNFt7KkG+rKN/7J2dhdiNxAAejD0MFeMkQy08cgQhHQc+Q==",
+      "path": "mathnet.numerics.mkl.win-x64/3.0.0",
+      "hashPath": "mathnet.numerics.mkl.win-x64.3.0.0.nupkg.sha512"
+    },
+    "MathNet.Numerics.Providers.MKL/5.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-cCOM4ImHjdbpD2iR4/6mVFq+sD0sI5hXlAYJXIKmob+20OiA7QQ259vY4GLXYOLBhy35D2QjGmBlgdzNNkuepw==",
+      "path": "mathnet.numerics.providers.mkl/5.0.0",
+      "hashPath": "mathnet.numerics.providers.mkl.5.0.0.nupkg.sha512"
+    },
+    "Microsoft.Data.Sqlite/6.0.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-1N2RKxj6ABpdluueSzv29oTFaEqoft6cotl4OoYo2LR8MN3puORCnBhMvHmiBgL5hDF7nLS/+goeLg9KmiLVlw==",
+      "path": "microsoft.data.sqlite/6.0.5",
+      "hashPath": "microsoft.data.sqlite.6.0.5.nupkg.sha512"
+    },
+    "Microsoft.Data.Sqlite.Core/6.0.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-NDvPAsJZSptFxB5B5t3a/7UUihO2nPm8nsEG3s2EtnccIotMsQqSkDdak/T/tWQUivzdiy1Q/0jXk97zQgD75Q==",
+      "path": "microsoft.data.sqlite.core/6.0.5",
+      "hashPath": "microsoft.data.sqlite.core.6.0.5.nupkg.sha512"
+    },
+    "Microsoft.NETCore.Platforms/5.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-VyPlqzH2wavqquTcYpkIIAQ6WdenuKoFN0BdYBbCWsclXacSOHNQn66Gt4z5NBqEYW0FAPm5rlvki9ZiCij5xQ==",
+      "path": "microsoft.netcore.platforms/5.0.0",
+      "hashPath": "microsoft.netcore.platforms.5.0.0.nupkg.sha512"
+    },
+    "OpenTK/4.7.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-vCECbhOC+WQumJ/7r+C+2CyGe+DRmvZs5bicEo2mHO4aE2S+yp2W3AYNUHnNt13OtwB/PgKe4sLEl88EvdDWvw==",
+      "path": "opentk/4.7.2",
+      "hashPath": "opentk.4.7.2.nupkg.sha512"
+    },
+    "OpenTK.Compute/4.7.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-pgcaCvR0csRbKzAvoTg954CWcU44CqmlCxIdvYZejSN2+WGsZaG7gdwTuoQu3FQfLLkf0BxBPXczRvWbtmpn1Q==",
+      "path": "opentk.compute/4.7.2",
+      "hashPath": "opentk.compute.4.7.2.nupkg.sha512"
+    },
+    "OpenTK.Core/4.7.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-jyjZKrC/w+M2jy8SCkMLtN9w7ROGZHPtgbyBDLWrOnpA3tS3F0RXDo8JzduQCjk3Ow17lz7Rhz937oF8iL+BGw==",
+      "path": "opentk.core/4.7.2",
+      "hashPath": "opentk.core.4.7.2.nupkg.sha512"
+    },
+    "OpenTK.Graphics/4.7.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ETKpp+Ol1PCNvbZuh5AeG21Bq6/km2gpilMkIn6SRc4OfnmywimuDNZdYE9kvjFnzDf5cwWEEgz8z/cqc8/x4A==",
+      "path": "opentk.graphics/4.7.2",
+      "hashPath": "opentk.graphics.4.7.2.nupkg.sha512"
+    },
+    "OpenTK.Input/4.7.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-EMP/VzwLSJYWmVSfdN5ZhGR5hE3Co/mOHNzd84uelT+RgpXw/0nZtgTyRpuyIE6iAAYfJvVkK4N9ra9ma9Xl0A==",
+      "path": "opentk.input/4.7.2",
+      "hashPath": "opentk.input.4.7.2.nupkg.sha512"
+    },
+    "OpenTK.Mathematics/4.7.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-HciTcWISIEJ/+yTUX3Jnbe5ytRcjgS1G4N1RWVDjI/1AVxD5pM633bQFxjHXTejjyj1PdGd+MXYWQdps88rVVA==",
+      "path": "opentk.mathematics/4.7.2",
+      "hashPath": "opentk.mathematics.4.7.2.nupkg.sha512"
+    },
+    "OpenTK.OpenAL/4.7.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-G3/X6qg+IkF4cyNoavSzKYZAa0FC/Poi81z+2WQokijlo1AQmAaY7wHn0gZgY0j7c42zHczUcbAw7jxWdnCLAQ==",
+      "path": "opentk.openal/4.7.2",
+      "hashPath": "opentk.openal.4.7.2.nupkg.sha512"
+    },
+    "OpenTK.redist.glfw/3.3.7.25": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-uMfTrHx8tKrPW7q0DgOD8smRtMbFmL8S9M9Vs2GDm13CMf773pBopCddhPOUX4tL7tQ+H9Gx/cYM9FNr2sQVsw==",
+      "path": "opentk.redist.glfw/3.3.7.25",
+      "hashPath": "opentk.redist.glfw.3.3.7.25.nupkg.sha512"
+    },
+    "OpenTK.Windowing.Common/4.7.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ZpkGsjBnIWmO0OenkQ/lRzRLDd1SWW3Mw8WGDhidYQt/pYevVVK9QJgqA1Fyz/FwEDwhTGJyt8mkjonJErbROg==",
+      "path": "opentk.windowing.common/4.7.2",
+      "hashPath": "opentk.windowing.common.4.7.2.nupkg.sha512"
+    },
+    "OpenTK.Windowing.Desktop/4.7.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-B9F6imMLwa2SXKQ2Sk1I0ecFS5mjscS15InA3QfKHjVAm1f8q+TBVxUkk1iZAP+GZ54QeUxiJQKFBta8dUJIsg==",
+      "path": "opentk.windowing.desktop/4.7.2",
+      "hashPath": "opentk.windowing.desktop.4.7.2.nupkg.sha512"
+    },
+    "OpenTK.Windowing.GraphicsLibraryFramework/4.7.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-frt63VlCAy0Ns52O0BQkrQfrZmvNRDKdO7lJP0JBN6LtMIWJwcBbWcGJz4HQJlovdlkLOZQbiFtrQ1AMKxZjYw==",
+      "path": "opentk.windowing.graphicslibraryframework/4.7.2",
+      "hashPath": "opentk.windowing.graphicslibraryframework.4.7.2.nupkg.sha512"
+    },
+    "SixLabors.Fonts/1.0.0-beta16": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-nv2wE6mjaoLb2t+fpba3tdGftZJgYEC11uRPyGPFL3gt/WDsHfUVRqtDTUThIMo0RTt0iCckHSPp2Oc+WI3iWg==",
+      "path": "sixlabors.fonts/1.0.0-beta16",
+      "hashPath": "sixlabors.fonts.1.0.0-beta16.nupkg.sha512"
+    },
+    "SixLabors.ImageSharp/2.1.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-oNHMT8+yUR9dyuU2r7fwsXvvS4OnfCs9N5i2y2p9iBxp3nvEZbe/hZWrOGfD7MX2lxOAlWzlhzj0q2uFwP8avg==",
+      "path": "sixlabors.imagesharp/2.1.1",
+      "hashPath": "sixlabors.imagesharp.2.1.1.nupkg.sha512"
+    },
+    "SixLabors.ImageSharp.Drawing/1.0.0-beta14": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-2mFbk5s9iu8fWiWyhbMo8VwHst2cw8LACQe36Fn6hlXkUwCEkyGVvdcdtHPQru7ESSnziW47Lt7Jkoay55RBcQ==",
+      "path": "sixlabors.imagesharp.drawing/1.0.0-beta14",
+      "hashPath": "sixlabors.imagesharp.drawing.1.0.0-beta14.nupkg.sha512"
+    },
+    "SQLitePCLRaw.bundle_e_sqlite3/2.0.6": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-zssYqiaucyGArZfg74rJuzK0ewgZiidsRVrZTmP7JLNvK806gXg6PGA46XzoJGpNPPA5uRcumwvVp6YTYxtQ5w==",
+      "path": "sqlitepclraw.bundle_e_sqlite3/2.0.6",
+      "hashPath": "sqlitepclraw.bundle_e_sqlite3.2.0.6.nupkg.sha512"
+    },
+    "SQLitePCLRaw.core/2.0.6": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Vh8n0dTvwXkCGur2WqQTITvk4BUO8i8h9ucSx3wwuaej3s2S6ZC0R7vqCTf9TfS/I4QkXO6g3W2YQIRFkOcijA==",
+      "path": "sqlitepclraw.core/2.0.6",
+      "hashPath": "sqlitepclraw.core.2.0.6.nupkg.sha512"
+    },
+    "SQLitePCLRaw.lib.e_sqlite3/2.0.6": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-xlstskMKalKQl0H2uLNe0viBM6fvAGLWqKZUQ3twX5y1tSOZKe0+EbXopQKYdbjJytNGI6y5WSKjpI+kVr2Ckg==",
+      "path": "sqlitepclraw.lib.e_sqlite3/2.0.6",
+      "hashPath": "sqlitepclraw.lib.e_sqlite3.2.0.6.nupkg.sha512"
+    },
+    "SQLitePCLRaw.provider.e_sqlite3/2.0.6": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-peXLJbhU+0clVBIPirihM1NoTBqw8ouBpcUsVMlcZ4k6fcL2hwgkctVB2Nt5VsbnOJcPspQL5xQK7QvLpxkMgg==",
+      "path": "sqlitepclraw.provider.e_sqlite3/2.0.6",
+      "hashPath": "sqlitepclraw.provider.e_sqlite3.2.0.6.nupkg.sha512"
+    },
+    "System.Memory/4.5.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3oDzvc/zzetpTKWMShs1AADwZjQ/36HnsufHRPcOjyRAAMLDlu2iD33MBI2opxnezcVUtXyqDXXjoFMOU9c7SA==",
+      "path": "system.memory/4.5.3",
+      "hashPath": "system.memory.4.5.3.nupkg.sha512"
+    },
+    "System.Runtime.CompilerServices.Unsafe/5.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ZD9TMpsmYJLrxbbmdvhwt9YEgG5WntEnZ/d1eH8JBX9LBp+Ju8BSBhUGbZMNVHHomWo2KVImJhTDl2hIgw/6MA==",
+      "path": "system.runtime.compilerservices.unsafe/5.0.0",
+      "hashPath": "system.runtime.compilerservices.unsafe.5.0.0.nupkg.sha512"
+    },
+    "System.Text.Encoding.CodePages/5.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-NyscU59xX6Uo91qvhOs2Ccho3AR2TnZPomo1Z0K6YpyztBPM/A5VbkzOO19sy3A3i1TtEnTxA7bCe3Us+r5MWg==",
+      "path": "system.text.encoding.codepages/5.0.0",
+      "hashPath": "system.text.encoding.codepages.5.0.0.nupkg.sha512"
+    }
+  }
+}
